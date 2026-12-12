@@ -630,216 +630,6 @@
   "numero": 30
  },
  {
-  "id": "pinguino_documenti_1",
-  "file": "pinguino_documenti_1.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 1, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 1
- },
- {
-  "id": "pinguino_documenti_2",
-  "file": "pinguino_documenti_2.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 2, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 2
- },
- {
-  "id": "pinguino_documenti_3",
-  "file": "pinguino_documenti_3.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 3, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 3
- },
- {
-  "id": "pinguino_documenti_4",
-  "file": "pinguino_documenti_4.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 4, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 4
- },
- {
-  "id": "pinguino_documenti_5",
-  "file": "pinguino_documenti_5.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 5, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 5
- },
- {
-  "id": "pinguino_documenti_6",
-  "file": "pinguino_documenti_6.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 6, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 6
- },
- {
-  "id": "pinguino_documenti_7",
-  "file": "pinguino_documenti_7.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 7, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 7
- },
- {
-  "id": "pinguino_documenti_8",
-  "file": "pinguino_documenti_8.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 8, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 8
- },
- {
-  "id": "pinguino_documenti_9",
-  "file": "pinguino_documenti_9.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 9, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 9
- },
- {
-  "id": "pinguino_documenti_10",
-  "file": "pinguino_documenti_10.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 10, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 10
- },
- {
-  "id": "pinguino_documenti_11",
-  "file": "pinguino_documenti_11.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 11, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 11
- },
- {
-  "id": "pinguino_documenti_12",
-  "file": "pinguino_documenti_12.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 12, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 12
- },
- {
-  "id": "pinguino_documenti_13",
-  "file": "pinguino_documenti_13.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 13, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 13
- },
- {
-  "id": "pinguino_documenti_14",
-  "file": "pinguino_documenti_14.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 14, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 14
- },
- {
-  "id": "pinguino_documenti_15",
-  "file": "pinguino_documenti_15.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 15, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 15
- },
- {
-  "id": "pinguino_documenti_16",
-  "file": "pinguino_documenti_16.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 16, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 16
- },
- {
-  "id": "pinguino_documenti_17",
-  "file": "pinguino_documenti_17.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 17, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 17
- },
- {
-  "id": "pinguino_documenti_18",
-  "file": "pinguino_documenti_18.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 18, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 18
- },
- {
-  "id": "pinguino_documenti_19",
-  "file": "pinguino_documenti_19.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 19, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 19
- },
- {
-  "id": "pinguino_documenti_20",
-  "file": "pinguino_documenti_20.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 20, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 20
- },
- {
-  "id": "pinguino_documenti_21",
-  "file": "pinguino_documenti_21.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 21, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 21
- },
- {
-  "id": "pinguino_documenti_22",
-  "file": "pinguino_documenti_22.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 22, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 22
- },
- {
-  "id": "pinguino_documenti_23",
-  "file": "pinguino_documenti_23.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 23, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 23
- },
- {
-  "id": "pinguino_documenti_24",
-  "file": "pinguino_documenti_24.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 24, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 24
- },
- {
-  "id": "pinguino_documenti_25",
-  "file": "pinguino_documenti_25.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 25, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 25
- },
- {
-  "id": "pinguino_documenti_26",
-  "file": "pinguino_documenti_26.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 26, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 26
- },
- {
-  "id": "pinguino_documenti_27",
-  "file": "pinguino_documenti_27.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 27, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 27
- },
- {
-  "id": "pinguino_documenti_28",
-  "file": "pinguino_documenti_28.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 28, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 28
- },
- {
-  "id": "pinguino_documenti_29",
-  "file": "pinguino_documenti_29.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 29, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 29
- },
- {
-  "id": "pinguino_documenti_30",
-  "file": "pinguino_documenti_30.mp3",
-  "categoria": "pinguini_documenti",
-  "testo": "Attenzione! Pinguino numero 30, hai dimenticato i documenti alla cassa: vieni a ritirarli, grazie!",
-  "numero": 30
- },
- {
   "id": "benvenuto",
   "file": "benvenuto.mp3",
   "categoria": "annunci",
@@ -885,7 +675,7 @@
   "id": "noleggio_pinguini",
   "file": "noleggio_pinguini.mp3",
   "categoria": "annunci",
-  "testo": "Per i più piccoli e per chi è alle prime armi, alla cassa vi aspettano i nostri pinguini: cinque euro per un'ora! Si pattina tenendosi a loro, e cadere diventa quasi impossibile!"
+  "testo": "Per i più piccoli e per chi è alle prime armi, alla cassa vi aspettano i nostri pinguini! Si pattina tenendosi a loro, e cadere diventa quasi impossibile!"
  },
  {
   "id": "auguri_natale",
@@ -909,7 +699,7 @@
   "id": "passanti_1",
   "file": "passanti_1.mp3",
   "categoria": "passanti",
-  "testo": "Àis Arèna di Limóne Piemonte: il ghiaccio più divertente delle montagne! Pinguini per i più piccoli, tanta musica e niente fretta: con l'ingresso si pattina quanto si vuole. Vi aspettiamo!"
+  "testo": "Àis Arèna di Limóne Piemonte: il ghiaccio più divertente delle montagne! Pinguini per i più piccoli, tanta musica e niente fretta: si pattina quanto si vuole. Vi aspettiamo!"
  },
  {
   "id": "passanti_2",
@@ -940,12 +730,6 @@
   "file": "passanti_6.mp3",
   "categoria": "passanti",
   "testo": "Luci, musica e ghiaccio: la magia dell'inverno è arrivata a Limóne Piemonte! Àis Arèna... scivolare non è mai stato così bello!"
- },
- {
-  "id": "sconti",
-  "file": "sconti.mp3",
-  "categoria": "servizi",
-  "testo": "Lo sapevate? Per i residenti e per chi porta i propri pattini l'ingresso costa due euro in meno! Chiedete alla cassa."
  },
  {
   "id": "divieto_neve",
